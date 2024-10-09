@@ -5,3 +5,4 @@ Welcome to the test_project_repo wiki!
 
 
 - https://github.com/wusatosi/setup-gh/tree/main
+- https://liblab.com/blog/using-github-graphql-api-with-github-actions/
